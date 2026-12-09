@@ -9,26 +9,26 @@
 class Base44 < Formula
   desc "CLI for creating, managing, and deploying Base44 applications"
   homepage "https://github.com/base44/cli"
-  version "0.3.11"
+  version "0.3.12"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/base44/cli/releases/download/v#{version}/base44-darwin-arm64.tar.gz"
-      sha256 "64a6091cce7937ca2243d962af358ae30ec864069e97c5c89b3479f85ac61fca"
+      sha256 "c018846ebca1ad7374378f6a1869cb28ded691d3cd0cb18dacc0ac3ac30b33ea"
     else
       url "https://github.com/base44/cli/releases/download/v#{version}/base44-darwin-x64.tar.gz"
-      sha256 "08bb2dae6e8ceabf3f8a18b989d2224d76086d84d0ee27a14232b1ad230b738b"
+      sha256 "beb915eead99b6f5518a5c39b1ed4c441e455dd4cadd126c770b18546707946f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/base44/cli/releases/download/v#{version}/base44-linux-arm64.tar.gz"
-      sha256 "2286e7f1fa91e4439946ed2ece7996e130de9c04438bc579529683bc456bf1b6"
+      sha256 "ea65d7344f9c084be2e5a607c1bcb6f0ab1b8c7d3d2a2ce2c04d52b816b552d6"
     else
       url "https://github.com/base44/cli/releases/download/v#{version}/base44-linux-x64.tar.gz"
-      sha256 "8f2b2c0159157583cb9e352022e1a803dc90c403b06490cd3043059ea0f2b329"
+      sha256 "8d54853918517dbca3c35798bff53ff71162d8048bb604285385bd5c393b5e7f"
     end
   end
 
